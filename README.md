@@ -4,18 +4,10 @@
 
 </div>
 
-<h3 align="center">About me</h3>
-
-I'm a third-year Information Technology student at HVL in Bergen, graduating in June 2027.
-I grew up between Kuala Lumpur and Bergen and work as comfortably in English as in Norwegian.
-Outside lectures I'm usually building something: a strategy game played on a real map,
-a deckbuilder for a card game, or a model that predicts football matches.
-The rest of the week I coach climbing at Bergen Klatreklubb.
-
-I'm looking for a place to start my career: internships, summer jobs and graduate
-positions in development or IT consulting.
-
-<p align="center"><a href="https://www.linkedin.com/in/alexander-rohde-jakobsen-b0bb76291/"><b>LinkedIn</b></a></p>
+<p align="center">
+Third-year IT student at HVL in Bergen. This page is about <b>how I build</b>.<br>
+For who I am, the story is on my website (coming soon) and on <a href="https://www.linkedin.com/in/alexander-rohde-jakobsen-b0bb76291/"><b>LinkedIn</b></a>.
+</p>
 
 <div align="center">
 
@@ -56,27 +48,48 @@ positions in development or IT consulting.
 
 ---
 
-<h3 align="center">Things I've built</h3>
+<h3 align="center">What I've built, and what it's made of</h3>
 
-<div align="center">
+**[Toparchy](https://toparchy.io)** · in development · private repository
 
-| Project | Description | Links |
-| :--- | :--- | :--- |
-| **Toparchy** | A strategy game played on a real world map, with collections and sealed-bid auctions. Next.js, React, Firebase and Mapbox. In development, private repository. | [Live](https://toparchy.io) |
-| **Forge** | A deckbuilder for the Riftbound card game that starts from the cards you actually own. TypeScript, React and Cloudflare Workers. | [Live](https://forge.alexander-rohde-jakobsen.workers.dev) · [Code](https://github.com/Alexrohjak/riftbound-deck-forge) |
-| **Premier League predictor** | A model that predicts match results, with a small web app to try it. A group project in machine learning at HVL. Python and Streamlit. | [Live](https://beste-dat158-prosjekt.streamlit.app/) · [Code](https://github.com/HVL186474/premier-league-predictor) |
+A strategy game played on a real world map, with themed collections and sealed-bid auctions.
 
-</div>
+- **Made of:** Next.js 15 and React 19 on the front, Firestore and Cloud Functions behind it, Mapbox for the map, Tailwind for styling.
+- **Kept honest by:** more than 1,500 automated tests in Vitest, run in CI with GitHub Actions, and Firestore security rules that decide what each player may read and write.
+- **My part:** built during my internship at Nettnaut Frontiers, where I have written most of the code.
+
+**[Forge](https://forge.alexander-rohde-jakobsen.workers.dev)** · [code](https://github.com/Alexrohjak/riftbound-deck-forge)
+
+A deckbuilder for the Riftbound card game that starts from the cards you actually own.
+
+- **Made of:** one rules engine in pure TypeScript with no input or output of its own, used by both a React web app and a command-line tool. The API is a single Cloudflare Worker on a D1 database.
+- **Kept honest by:** 567 tests, and 33 legality checks that a deck must pass before it can be saved.
+- **The hard part:** the rules. I read both official rulebooks cover to cover, because community guides miss rules that change which decks are legal.
+
+**[Premier League predictor](https://beste-dat158-prosjekt.streamlit.app/)** · [code](https://github.com/HVL186474/premier-league-predictor)
+
+Pick a home team and an away team and get the chance of a home win, a draw or an away win.
+
+- **Made of:** Python and scikit-learn, with a Streamlit app on top. The model is a logistic regression on the difference in Elo rating between the two teams.
+- **Kept honest by:** comparing models on one season and reporting final numbers on a later season the model had never seen, plus pytest for the code.
+- **My part:** a group project with a classmate in the machine learning course at HVL.
 
 ---
 
 <h3 align="center">How I work</h3>
 
-Since June 2026 I've been a developer intern at **Nettnaut Frontiers**, where I helped a
-senior mentor develop a set of rules for building software with AI coding agents in a
-structured and secure way: write down what you are building first, split it into small
-tasks, and test everything. I was its first test user, and Toparchy is the project I
-built with it.
+I write down what I'm building before I build it. Each of the projects above started
+from a written plan, and each has tests that run before changes go out.
 
-In November 2026 I did an externship at **Avo Consulting**, where I made a client's app
-work on phones and tablets and sat in on client meetings. I'm also **AWS certified**.
+That habit comes from **Nettnaut Frontiers**, where I've been a developer intern since
+June 2026. I helped a senior mentor develop a set of rules for building software with
+AI coding agents in a structured and secure way, and I was its first test user.
+I'm also AWS certified.
+
+---
+
+<h3 align="center">Currently</h3>
+
+- Building my personal website with Astro, in the same colours as this page
+- Working on Toparchy
+- Looking for a first job in tech from summer 2027: internships, summer jobs and graduate positions

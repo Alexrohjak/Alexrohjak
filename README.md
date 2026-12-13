@@ -50,12 +50,12 @@ For who I am, the story is on my website (coming soon) and on <a href="https://w
 
 <h3 align="center">What I've built, and what it's made of</h3>
 
-**[Toparchy](https://toparchy.io)** · in development · private repository
+**[Toparchy](https://toparchy.io)** · in development · [about the build](https://github.com/Alexrohjak/toparchy)
 
 A strategy game played on a real world map, with themed collections and sealed-bid auctions.
 
 - **Made of:** Next.js 15 and React 19 on the front, Firestore and Cloud Functions behind it, Mapbox for the map, Tailwind for styling.
-- **Kept honest by:** more than 1,500 automated tests in Vitest, run in CI with GitHub Actions, and Firestore security rules that decide what each player may read and write.
+- **Kept honest by:** more than 2,200 automated tests in Vitest, run in CI with GitHub Actions, and Firestore security rules that decide what each player may read and write.
 - **My part:** built during my internship at Nettnaut Frontiers, where I have written most of the code.
 
 **[Forge](https://forge.alexander-rohde-jakobsen.workers.dev)** · [code](https://github.com/Alexrohjak/riftbound-deck-forge)

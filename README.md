@@ -17,7 +17,11 @@ positions in development or IT consulting.
 
 <p align="center"><a href="https://www.linkedin.com/in/alexander-rohde-jakobsen-b0bb76291/"><b>LinkedIn</b></a></p>
 
----
+<div align="center">
+
+<img src="route.svg" alt="The route so far: grew up in Kuala Lumpur, A Levels 2023. HVL in Bergen, BSc Information Technology from 2024. Climbing coach at Bergen Klatreklubb since 2024. Developer intern at Nettnaut Frontiers since June 2026. Externship at Avo Consulting, November 2026. Graduating June 2027, next hold: a first job in tech." width="100%" />
+
+</div>
 
 <h3 align="center">Tech I work with</h3>
 
@@ -76,11 +80,3 @@ built with it.
 
 In November 2026 I did an externship at **Avo Consulting**, where I made a client's app
 work on phones and tablets and sat in on client meetings. I'm also **AWS certified**.
-
----
-
-<h3 align="center">Off the keyboard</h3>
-
-I've coached climbing at Bergen Klatreklubb since 2024. I plan and lead sessions for
-kids' groups and help run competitions, which has taught me a lot about explaining
-things clearly.

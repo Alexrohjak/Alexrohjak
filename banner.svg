@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Alexander Rohde Jakobsen. IT student in Bergen, graduating June 2027.">
+  <defs>
+    <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse"><path d="M50 0H0V50" fill="none" stroke="#ffffff" stroke-opacity=".035"/></pattern>
+    <linearGradient id="wall" x1="0" x2="1"><stop offset="0" stop-color="#18231e"/><stop offset="1" stop-color="#121a16"/></linearGradient>
+    <clipPath id="r"><rect width="1200" height="300" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="1200" height="300" fill="#0e1512"/>
+    <rect width="1200" height="300" fill="url(#grid)"/>
+    <rect x="1120" width="80" height="300" fill="url(#wall)"/>
+    <path d="M1120 0V300" stroke="#ffffff" stroke-opacity=".07"/>
+    <ellipse cx="1152" cy="14" rx="9" ry="5" fill="#6fcf9f" transform="rotate(-26 1152 14)"/><ellipse cx="1166" cy="44" rx="8" ry="5" fill="#5d7468" transform="rotate(28 1166 44)"/><ellipse cx="1164" cy="77" rx="6" ry="5" fill="#e9efe9" transform="rotate(-3 1164 77)"/><ellipse cx="1158" cy="106" rx="7" ry="5" fill="#2f6b52" transform="rotate(5 1158 106)"/><ellipse cx="1159" cy="136" rx="10" ry="5" fill="#f08a45" transform="rotate(30 1159 136)"/><ellipse cx="1146" cy="177" rx="10" ry="5" fill="#6fcf9f" transform="rotate(6 1146 177)"/><ellipse cx="1157" cy="198" rx="7" ry="5" fill="#5d7468" transform="rotate(5 1157 198)"/><ellipse cx="1140" cy="233" rx="9" ry="6" fill="#e9efe9" transform="rotate(4 1140 233)"/><ellipse cx="1139" cy="269" rx="8" ry="6" fill="#2f6b52" transform="rotate(-24 1139 269)"/>
+    <text x="64" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" letter-spacing="3" fill="#7fd6aa">IT STUDENT · BERGEN · GRADUATING JUNE 2027</text>
+    <text x="62" y="168" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="66" fill="#f2f5f1">Alexander Rohde Jakobsen</text>
+    <text x="64" y="220" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" fill="#a3b1a8">I build things for the web and the cloud, and coach climbing.</text>
+    <path d="M1074.4 0V78" stroke="#f08a45" stroke-width="4" stroke-linecap="round"/>
+    <g transform="translate(1004 72) scale(1.46)">
+      <path d="M48 0 L45 52 Q40 70 44 90" stroke="#f08a45" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <g fill="none" stroke="#e9efe9" stroke-linecap="round" stroke-linejoin="round">
+        <g stroke-width="5"><path d="M44 52 L61 45 L77 51"/><path d="M44 55 L60 59 L77 65"/></g>
+        <path d="M44 53 L37 31" stroke-width="7"/>
+        <path d="M38 32 L45 22 L48 11" stroke-width="4"/>
+        <path d="M37 35 L33 49 L42 63" stroke-width="4"/>
+      </g>
+      <path d="M75 47h4v9h-4z M75 61h4v9h-4z" fill="#e9efe9"/>
+      <circle cx="34" cy="21" r="7.5" fill="#f1d7bd"/><path d="M26.3 20.5 a7.7 7.7 0 0 1 15.4 0 Z" fill="#f08a45"/>
+      <rect x="40" y="49" width="10" height="7" rx="2" fill="#6e7772"/>
+    </g>
+  </g>
+</svg>
